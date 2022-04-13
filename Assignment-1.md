@@ -11,7 +11,7 @@ Name of the student: Sushant Jadhav
 
 3. Describe the proposed solution to the identified problem
 - A model is semi-automatic, which will indicate to the user regarding empty as well as full of an overhead tank.
-Which consists an Ultrasonic sensor, Aurdino and a Buzzer. From the buzzer indication user will came to know whether tank is empty or full based on that user can turn on or off the motor.
+Which consists of an Ultrasonic sensor, Arduino, and a Buzzer. From the buzzer indication, the user will come to know whether the tank is empty or full based on that user can turn on or off the motor.
 
 4. Mention which all disciplines of engineering get involved to provide the proposed solution.
 - E&C, E&E, CSE
